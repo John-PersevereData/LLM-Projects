@@ -1,0 +1,10 @@
+# Ignore virtual environment directory
+.venv/
+venv/
+
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+
+# Ignore other common project files
+.DS_Store
